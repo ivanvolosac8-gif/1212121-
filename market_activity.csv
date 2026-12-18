@@ -1,0 +1,11 @@
+question,condition_id,events,book_snapshots,price_changes,level_updates,trade_events,yes_quote_changes,token_quote_changes,trade_event_notional,events_per_min,trades_per_min,yes_bid,yes_ask,token_mismatch,changes_before_snapshot
+"Will Bitcoin dip to $35,000 by December 31, 2026?",0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2,8198,8,8078,16416,4,54,108,28.4796,273.101,0.133,0.126,0.127,0,0
+"Will Bitcoin dip to $40,000 by December 31, 2026?",0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2,148322,10,116800,281578,4,15754,31508,136.8679,4941.07,0.133,0.399,0.4,0,0
+Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,0x50642b28be893e8752649e9ae6d687558fc5dcfeeecd10713cf59ef6ea0edce4,1068,10,1054,2332,4,0,0,113.959,35.578,0.133,0.82,0.83,0,0
+Will Google have the best AI model at the end of December 2026?,0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb,719,6,708,1476,5,0,0,11.0,23.952,0.167,0.1,0.11,0,0
+"US announces end of Iranian blockade by January 31, 2027?",0xeb52ebb2cab7ea7e27c4baa2a924566a8fe2cba8c69486b103f0fba4c2073e76,4605,2,4603,9324,0,0,0,0.0,153.407,0.0,0.12,0.13,0,0
+"Will Bitcoin dip to $40,000 in December?",0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000,45274,30,41819,89720,25,1700,3400,875.8252,1508.219,0.833,0.394,0.395,0,0
+Will there be no change in Fed interest rates after the January 2027 meeting?,0xf6e7c89ec4b5d3c887ed9b70dfbcac9392e287367783ce475d32e8c16ed9f61c,1293,16,1269,2748,8,0,0,663.4286,43.074,0.267,0.16,0.17,0,0
+"Will Bitcoin dip to $37,500 in December?",0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000,10545,6,9329,20638,2,604,1208,12.0,351.287,0.067,0.233,0.238,0,0
+"Will Russia announce a new forced mobilization by December 31, 2026?",0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8,5045,22,4647,9578,20,178,356,3146.1605,168.065,0.666,0.126,0.137,0,0
+"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 360m and 400m?",0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4,8683,30,8079,16342,24,275,550,1747.8332,289.258,0.8,0.595,0.616,0,0

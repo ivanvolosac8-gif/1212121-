@@ -1,0 +1,28 @@
+{
+  "duration_minutes": 29.961336683333332,
+  "market_frames": 728,
+  "events_per_minute": 24.264605003568153,
+  "trade_events": 2,
+  "trade_events_per_minute": 0.06675269602082022,
+  "quote_changes": 0,
+  "depth_changes": 21,
+  "imbalance_changes": 21,
+  "quote_change_pct": 0.0,
+  "depth_change_pct": 2.8885832187070153,
+  "imbalance_change_pct": 2.8885832187070153,
+  "median_event_interval_sec": 0.51232,
+  "p95_event_interval_sec": 8.916585499999972,
+  "max_event_interval_sec": 56.169055,
+  "imbalance_range": 0.0024768109503660457,
+  "max_bid_depth_change": 333.3299999999872,
+  "max_ask_depth_change": 300.0,
+  "total_trade_event_notional_usdc": 115.15751999999999,
+  "price_prediction_testable": false,
+  "research_requirements": {
+    "duration_at_least_30_min": false,
+    "at_least_100_trade_events": false,
+    "at_least_30_quote_changes": false,
+    "at_least_50_depth_changes": false
+  },
+  "research_checks_passed": 0
+}

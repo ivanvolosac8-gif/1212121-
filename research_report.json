@@ -1,0 +1,30 @@
+{
+  "session_id": "20261218_062905_856095",
+  "total_combinations": 390,
+  "validation_candidates": 116,
+  "selected_signals": 4,
+  "test_passed": 3,
+  "horizons": [
+    1,
+    5,
+    10,
+    50,
+    100
+  ],
+  "features": [
+    "imbalance_l1",
+    "imbalance_l5",
+    "ofi",
+    "normalized_ofi",
+    "ofi_sum_10",
+    "ofi_sum_50",
+    "ofi_sum_100",
+    "imbalance_mean_10",
+    "imbalance_mean_50",
+    "imbalance_mean_100",
+    "microprice_edge",
+    "bid_depth_delta",
+    "ask_depth_delta"
+  ],
+  "processing_seconds": 15.784586923000461
+}

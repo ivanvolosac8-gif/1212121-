@@ -1,0 +1,19 @@
+{
+  "source_states": 1452,
+  "replay_frames": 728,
+  "trade_events": 2,
+  "duration_sec": 1797.680201,
+  "missing_timestamps": 0,
+  "negative_time_intervals": 0,
+  "yes_unique_mid_prices": 1,
+  "no_unique_mid_prices": 1,
+  "yes_mid_changes": 0,
+  "imbalance_changes": 21,
+  "mirror_errors": 0,
+  "max_mirror_error": 0.0,
+  "mean_yes_spread_pct": 28.571428571428562,
+  "mean_no_spread_pct": 0.10035122930255894,
+  "mean_yes_imbalance": -0.07289327410755654,
+  "min_yes_imbalance": -0.07425686251323893,
+  "max_yes_imbalance": -0.07178005156287288
+}

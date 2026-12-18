@@ -1,0 +1,21 @@
+{
+  "market": "Xi Jinping out before 2027?",
+  "condition_id": "0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7",
+  "statistics": {
+    "total_lines": 1902,
+    "event_book": 6,
+    "book_snapshots": 6,
+    "event_price_change": 723,
+    "updated_levels": 1276,
+    "applied_changes": 1494,
+    "quote_checks": 2892,
+    "event_new_market": 1171,
+    "ignored_market": 1171,
+    "deleted_levels": 218,
+    "event_last_trade_price": 2,
+    "trades": 2
+  },
+  "quote_accuracy_percent": 100.0,
+  "validation_errors": 0,
+  "reconstructed_states": 1452
+}

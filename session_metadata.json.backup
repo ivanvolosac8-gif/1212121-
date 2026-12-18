@@ -1,0 +1,22 @@
+{
+  "question": "Xi Jinping out before 2027?",
+  "condition_id": "0xe4f4b614a6c2b4ecd8eb700d19c0e6533d3fbd1bc28193b2255394ef74006e6f",
+  "token_ids": {
+    "yes": "32338220190071351435772801779725302244575775216413325951443816017994629993401",
+    "no": "25659310674993675562345759665114759892400026242514633218387667107987341231962"
+  },
+  "active": true,
+  "closed": false,
+  "accepting_orders": true,
+  "duration_seconds": 1800,
+  "started_at_utc": "2026-12-18T05:10:06.887476+00:00",
+  "finished_at_utc": "2026-12-18T05:40:08.556972+00:00",
+  "total_events": 1902,
+  "reconnects": 0,
+  "event_counts": {
+    "book": 6,
+    "price_change": 723,
+    "new_market": 1171,
+    "last_trade_price": 2
+  }
+}

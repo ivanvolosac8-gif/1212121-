@@ -1,0 +1,4 @@
+scenario,orders,any_fills,full_fills,partial_fills,fill_rate_pct,full_fill_rate_pct,filled_contracts,median_initial_queue,median_fill_delay_sec,censored_orders
+CONSERVATIVE,1100.0,0.0,0.0,0.0,0.0,0.0,0.0,235.0,,148.0
+INTERMEDIATE,1100.0,0.0,0.0,0.0,0.0,0.0,0.0,235.0,,148.0
+OPTIMISTIC,1100.0,0.0,0.0,0.0,0.0,0.0,0.0,235.0,,148.0

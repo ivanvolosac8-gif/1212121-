@@ -1,0 +1,128 @@
+{
+  "session_id": "20261218_062905_856095",
+  "updated_at_utc": "2026-12-18T06:59:07.205459+00:00",
+  "elapsed_seconds": 1801.1004201760006,
+  "connections": 1,
+  "ready_tokens": 20,
+  "total_tokens": 20,
+  "global_statistics": {
+    "messages": 233878,
+    "events": 233897,
+    "event_book": 140,
+    "accepted_events": 233752,
+    "event_price_change": 196386,
+    "event_best_bid_ask": 37130,
+    "event_last_trade_price": 96,
+    "ping_sent": 179,
+    "pong_received": 179,
+    "event_new_market": 145,
+    "ignored_events": 145
+  },
+  "market_statistics": {
+    "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2": {
+      "events": 8198,
+      "book": 8,
+      "price_change": 8078,
+      "level_updates": 16416,
+      "best_bid_ask": 108,
+      "token_quote_changes": 108,
+      "yes_quote_changes": 54,
+      "last_trade_price": 4,
+      "trade_event_notional": 28.479612008,
+      "trade_event_contracts": 32.571628
+    },
+    "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2": {
+      "events": 148322,
+      "book": 10,
+      "price_change": 116800,
+      "level_updates": 281578,
+      "best_bid_ask": 31508,
+      "token_quote_changes": 31508,
+      "yes_quote_changes": 15754,
+      "last_trade_price": 4,
+      "trade_event_notional": 136.86794000000003,
+      "trade_event_contracts": 344.02
+    },
+    "0x50642b28be893e8752649e9ae6d687558fc5dcfeeecd10713cf59ef6ea0edce4": {
+      "events": 1068,
+      "book": 10,
+      "price_change": 1054,
+      "level_updates": 2332,
+      "last_trade_price": 4,
+      "trade_event_notional": 113.95900008000001,
+      "trade_event_contracts": 633.105556
+    },
+    "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb": {
+      "events": 719,
+      "book": 6,
+      "price_change": 708,
+      "level_updates": 1476,
+      "last_trade_price": 5,
+      "trade_event_notional": 11.000000100000001,
+      "trade_event_contracts": 109.09091
+    },
+    "0xeb52ebb2cab7ea7e27c4baa2a924566a8fe2cba8c69486b103f0fba4c2073e76": {
+      "events": 4605,
+      "book": 2,
+      "price_change": 4603,
+      "level_updates": 9324
+    },
+    "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000": {
+      "events": 45274,
+      "book": 30,
+      "price_change": 41819,
+      "level_updates": 89720,
+      "best_bid_ask": 3400,
+      "token_quote_changes": 3400,
+      "yes_quote_changes": 1700,
+      "last_trade_price": 25,
+      "trade_event_notional": 875.8251606109999,
+      "trade_event_contracts": 1571.9144589999999
+    },
+    "0xf6e7c89ec4b5d3c887ed9b70dfbcac9392e287367783ce475d32e8c16ed9f61c": {
+      "events": 1293,
+      "book": 16,
+      "price_change": 1269,
+      "level_updates": 2748,
+      "last_trade_price": 8,
+      "trade_event_notional": 663.4286000400001,
+      "trade_event_contracts": 3917.7394120000004
+    },
+    "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000": {
+      "events": 10545,
+      "book": 6,
+      "price_change": 9329,
+      "level_updates": 20638,
+      "best_bid_ask": 1208,
+      "token_quote_changes": 1208,
+      "yes_quote_changes": 604,
+      "last_trade_price": 2,
+      "trade_event_notional": 11.999999342,
+      "trade_event_contracts": 15.645503
+    },
+    "0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8": {
+      "events": 5045,
+      "book": 22,
+      "price_change": 4647,
+      "level_updates": 9578,
+      "last_trade_price": 20,
+      "trade_event_notional": 3146.160457411,
+      "trade_event_contracts": 3700.529996999999,
+      "best_bid_ask": 356,
+      "token_quote_changes": 356,
+      "yes_quote_changes": 178
+    },
+    "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4": {
+      "events": 8683,
+      "book": 30,
+      "price_change": 8079,
+      "level_updates": 16342,
+      "last_trade_price": 24,
+      "trade_event_notional": 1747.833249515,
+      "trade_event_contracts": 3029.840901,
+      "best_bid_ask": 550,
+      "token_quote_changes": 550,
+      "yes_quote_changes": 275
+    }
+  }
+}

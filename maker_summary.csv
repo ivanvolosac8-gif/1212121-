@@ -1,0 +1,61 @@
+question,outcome,scenario,orders,any_fills,full_fills,partial_fills,fill_rate_pct,full_fill_rate_pct,filled_contracts,median_initial_queue,median_fill_delay_sec,censored_orders
+"US announces end of Iranian blockade by January 31, 2027?",NO,CONSERVATIVE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,5691.647692,,1.0
+"US announces end of Iranian blockade by January 31, 2027?",NO,INTERMEDIATE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,5691.647692,,1.0
+"US announces end of Iranian blockade by January 31, 2027?",NO,OPTIMISTIC,58.0,0.0,0.0,0.0,0.0,0.0,0.0,5691.647692,,1.0
+"US announces end of Iranian blockade by January 31, 2027?",YES,CONSERVATIVE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,23050.24,,1.0
+"US announces end of Iranian blockade by January 31, 2027?",YES,INTERMEDIATE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,23050.24,,1.0
+"US announces end of Iranian blockade by January 31, 2027?",YES,OPTIMISTIC,58.0,0.0,0.0,0.0,0.0,0.0,0.0,23050.24,,1.0
+"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 360m and 400m?",NO,CONSERVATIVE,57.0,0.0,0.0,0.0,0.0,0.0,0.0,95.0,,6.0
+"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 360m and 400m?",NO,INTERMEDIATE,57.0,0.0,0.0,0.0,0.0,0.0,0.0,95.0,,6.0
+"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 360m and 400m?",NO,OPTIMISTIC,57.0,0.0,0.0,0.0,0.0,0.0,0.0,95.0,,6.0
+"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 360m and 400m?",YES,CONSERVATIVE,57.0,0.0,0.0,0.0,0.0,0.0,0.0,20.48,,6.0
+"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 360m and 400m?",YES,INTERMEDIATE,57.0,0.0,0.0,0.0,0.0,0.0,0.0,20.48,,6.0
+"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 360m and 400m?",YES,OPTIMISTIC,57.0,0.0,0.0,0.0,0.0,0.0,0.0,20.48,,6.0
+"Will Bitcoin dip to $35,000 by December 31, 2026?",NO,CONSERVATIVE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,337.0,,7.0
+"Will Bitcoin dip to $35,000 by December 31, 2026?",NO,INTERMEDIATE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,337.0,,7.0
+"Will Bitcoin dip to $35,000 by December 31, 2026?",NO,OPTIMISTIC,58.0,0.0,0.0,0.0,0.0,0.0,0.0,337.0,,7.0
+"Will Bitcoin dip to $35,000 by December 31, 2026?",YES,CONSERVATIVE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,94.0,,5.0
+"Will Bitcoin dip to $35,000 by December 31, 2026?",YES,INTERMEDIATE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,94.0,,5.0
+"Will Bitcoin dip to $35,000 by December 31, 2026?",YES,OPTIMISTIC,58.0,0.0,0.0,0.0,0.0,0.0,0.0,94.0,,5.0
+"Will Bitcoin dip to $37,500 in December?",NO,CONSERVATIVE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,234.0,,3.0
+"Will Bitcoin dip to $37,500 in December?",NO,INTERMEDIATE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,234.0,,3.0
+"Will Bitcoin dip to $37,500 in December?",NO,OPTIMISTIC,58.0,0.0,0.0,0.0,0.0,0.0,0.0,234.0,,3.0
+"Will Bitcoin dip to $37,500 in December?",YES,CONSERVATIVE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,235.0,,3.0
+"Will Bitcoin dip to $37,500 in December?",YES,INTERMEDIATE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,235.0,,3.0
+"Will Bitcoin dip to $37,500 in December?",YES,OPTIMISTIC,58.0,0.0,0.0,0.0,0.0,0.0,0.0,235.0,,3.0
+"Will Bitcoin dip to $40,000 by December 31, 2026?",NO,CONSERVATIVE,60.0,0.0,0.0,0.0,0.0,0.0,0.0,200.0,,14.0
+"Will Bitcoin dip to $40,000 by December 31, 2026?",NO,INTERMEDIATE,60.0,0.0,0.0,0.0,0.0,0.0,0.0,200.0,,14.0
+"Will Bitcoin dip to $40,000 by December 31, 2026?",NO,OPTIMISTIC,60.0,0.0,0.0,0.0,0.0,0.0,0.0,200.0,,14.0
+"Will Bitcoin dip to $40,000 by December 31, 2026?",YES,CONSERVATIVE,60.0,0.0,0.0,0.0,0.0,0.0,0.0,70.0,,33.0
+"Will Bitcoin dip to $40,000 by December 31, 2026?",YES,INTERMEDIATE,60.0,0.0,0.0,0.0,0.0,0.0,0.0,70.0,,33.0
+"Will Bitcoin dip to $40,000 by December 31, 2026?",YES,OPTIMISTIC,60.0,0.0,0.0,0.0,0.0,0.0,0.0,70.0,,33.0
+"Will Bitcoin dip to $40,000 in December?",NO,CONSERVATIVE,60.0,0.0,0.0,0.0,0.0,0.0,0.0,9.0,,16.0
+"Will Bitcoin dip to $40,000 in December?",NO,INTERMEDIATE,60.0,0.0,0.0,0.0,0.0,0.0,0.0,9.0,,16.0
+"Will Bitcoin dip to $40,000 in December?",NO,OPTIMISTIC,60.0,0.0,0.0,0.0,0.0,0.0,0.0,9.0,,16.0
+"Will Bitcoin dip to $40,000 in December?",YES,CONSERVATIVE,60.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,,13.0
+"Will Bitcoin dip to $40,000 in December?",YES,INTERMEDIATE,60.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,,13.0
+"Will Bitcoin dip to $40,000 in December?",YES,OPTIMISTIC,60.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,,13.0
+Will Google have the best AI model at the end of December 2026?,NO,CONSERVATIVE,47.0,0.0,0.0,0.0,0.0,0.0,0.0,4532.227272,,2.0
+Will Google have the best AI model at the end of December 2026?,NO,INTERMEDIATE,47.0,0.0,0.0,0.0,0.0,0.0,0.0,4532.227272,,2.0
+Will Google have the best AI model at the end of December 2026?,NO,OPTIMISTIC,47.0,0.0,0.0,0.0,0.0,0.0,0.0,4532.227272,,2.0
+Will Google have the best AI model at the end of December 2026?,YES,CONSERVATIVE,47.0,0.0,0.0,0.0,0.0,0.0,0.0,813.2,,2.0
+Will Google have the best AI model at the end of December 2026?,YES,INTERMEDIATE,47.0,0.0,0.0,0.0,0.0,0.0,0.0,813.2,,2.0
+Will Google have the best AI model at the end of December 2026?,YES,OPTIMISTIC,47.0,0.0,0.0,0.0,0.0,0.0,0.0,813.2,,2.0
+"Will Russia announce a new forced mobilization by December 31, 2026?",NO,CONSERVATIVE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,15.0,,8.0
+"Will Russia announce a new forced mobilization by December 31, 2026?",NO,INTERMEDIATE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,15.0,,8.0
+"Will Russia announce a new forced mobilization by December 31, 2026?",NO,OPTIMISTIC,58.0,0.0,0.0,0.0,0.0,0.0,0.0,15.0,,8.0
+"Will Russia announce a new forced mobilization by December 31, 2026?",YES,CONSERVATIVE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,4.93643,,8.0
+"Will Russia announce a new forced mobilization by December 31, 2026?",YES,INTERMEDIATE,58.0,0.0,0.0,0.0,0.0,0.0,0.0,4.93643,,8.0
+"Will Russia announce a new forced mobilization by December 31, 2026?",YES,OPTIMISTIC,58.0,0.0,0.0,0.0,0.0,0.0,0.0,4.93643,,8.0
+Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,NO,CONSERVATIVE,45.0,0.0,0.0,0.0,0.0,0.0,0.0,35255.011831,,3.0
+Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,NO,INTERMEDIATE,45.0,0.0,0.0,0.0,0.0,0.0,0.0,35255.011831,,3.0
+Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,NO,OPTIMISTIC,45.0,0.0,0.0,0.0,0.0,0.0,0.0,35255.011831,,3.0
+Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,YES,CONSERVATIVE,45.0,0.0,0.0,0.0,0.0,0.0,0.0,32161.221108,,3.0
+Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,YES,INTERMEDIATE,45.0,0.0,0.0,0.0,0.0,0.0,0.0,32161.221108,,3.0
+Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,YES,OPTIMISTIC,45.0,0.0,0.0,0.0,0.0,0.0,0.0,32161.221108,,3.0
+Will there be no change in Fed interest rates after the January 2027 meeting?,NO,CONSERVATIVE,49.0,0.0,0.0,0.0,0.0,0.0,0.0,32508.323518,,7.0
+Will there be no change in Fed interest rates after the January 2027 meeting?,NO,INTERMEDIATE,49.0,0.0,0.0,0.0,0.0,0.0,0.0,32508.323518,,7.0
+Will there be no change in Fed interest rates after the January 2027 meeting?,NO,OPTIMISTIC,49.0,0.0,0.0,0.0,0.0,0.0,0.0,32508.323518,,7.0
+Will there be no change in Fed interest rates after the January 2027 meeting?,YES,CONSERVATIVE,49.0,0.0,0.0,0.0,0.0,0.0,0.0,31820.052857,,7.0
+Will there be no change in Fed interest rates after the January 2027 meeting?,YES,INTERMEDIATE,49.0,0.0,0.0,0.0,0.0,0.0,0.0,31820.052857,,7.0
+Will there be no change in Fed interest rates after the January 2027 meeting?,YES,OPTIMISTIC,49.0,0.0,0.0,0.0,0.0,0.0,0.0,31820.052857,,7.0

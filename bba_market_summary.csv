@@ -1,0 +1,11 @@
+question,condition_id,bba_events,immediate_matches,future_pc_matches,future_snapshot_matches,unexplained,no_previous_state,one_side_matches,neither_side_matches,bid_matches,ask_matches,diagnostic_match_pct
+"Will Bitcoin dip to $35,000 by December 31, 2026?",0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2,108,0,108,0,0,0,108,0,54,54,100.0
+"Will Bitcoin dip to $40,000 by December 31, 2026?",0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2,31508,0,31508,0,0,0,31506,2,15753,15753,100.0
+Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,0x50642b28be893e8752649e9ae6d687558fc5dcfeeecd10713cf59ef6ea0edce4,0,0,0,0,0,0,0,0,0,0,
+Will Google have the best AI model at the end of December 2026?,0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb,0,0,0,0,0,0,0,0,0,0,
+"US announces end of Iranian blockade by January 31, 2027?",0xeb52ebb2cab7ea7e27c4baa2a924566a8fe2cba8c69486b103f0fba4c2073e76,0,0,0,0,0,0,0,0,0,0,
+"Will Bitcoin dip to $40,000 in December?",0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000,3400,0,3400,0,0,0,3396,4,1698,1698,100.0
+Will there be no change in Fed interest rates after the January 2027 meeting?,0xf6e7c89ec4b5d3c887ed9b70dfbcac9392e287367783ce475d32e8c16ed9f61c,0,0,0,0,0,0,0,0,0,0,
+"Will Bitcoin dip to $37,500 in December?",0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000,1208,0,1208,0,0,0,1208,0,604,604,100.0
+"Will Russia announce a new forced mobilization by December 31, 2026?",0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8,356,0,356,0,0,0,352,4,176,176,100.0
+"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 360m and 400m?",0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4,550,0,550,0,0,0,548,2,274,274,100.0
