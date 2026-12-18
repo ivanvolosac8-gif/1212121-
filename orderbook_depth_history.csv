@@ -1,0 +1,17 @@
+checked_at,market,outcome,best_bid,best_ask,bid_depth_usd,ask_depth_usd,ask_bid_ratio,depth_range
+2026-12-17 16:27:55,Will Avengers: Doomsday be the top grossing movie of 2026?,Yes,0.013,0.015,26.02574,1054.65065991,40.523368784518716,0.01
+2026-12-17 16:27:55,Will Avengers: Doomsday be the top grossing movie of 2026?,No,0.985,0.987,82784.899607457,25514.54501,0.3082028864078218,0.01
+2026-12-17 16:30:33,Will Avengers: Doomsday be the top grossing movie of 2026?,Yes,0.013,0.015,26.02574,1054.65065991,40.523368784518716,0.01
+2026-12-17 16:30:33,Will Avengers: Doomsday be the top grossing movie of 2026?,No,0.985,0.987,82824.13127745701,25514.54501,0.3080568985930858,0.01
+2026-12-17 16:35:34,Will Avengers: Doomsday be the top grossing movie of 2026?,Yes,0.013,0.015,26.02574,1052.7906599100002,40.45190107601168,0.01
+2026-12-17 16:35:34,Will Avengers: Doomsday be the top grossing movie of 2026?,No,0.985,0.987,82701.99127745701,25514.54501,0.3085118582501989,0.01
+2026-12-17 16:40:34,Will Avengers: Doomsday be the top grossing movie of 2026?,Yes,0.013,0.014,27.32574,35.0,1.280843629486338,0.01
+2026-12-17 16:40:34,Will Avengers: Doomsday be the top grossing movie of 2026?,No,0.986,0.987,84494.643410462,25613.24501,0.3031345417433717,0.01
+2026-12-17 16:45:34,Will Avengers: Doomsday be the top grossing movie of 2026?,Yes,0.013,0.014,26.02574,31.21286,1.1993073011564706,0.01
+2026-12-17 16:45:34,Will Avengers: Doomsday be the top grossing movie of 2026?,No,0.986,0.987,84227.88352046201,25514.54501,0.3029227845170963,0.01
+2026-12-17 16:50:34,Will Avengers: Doomsday be the top grossing movie of 2026?,Yes,0.013,0.014,26.02574,29.212859984,1.1224603021470283,0.01
+2026-12-17 16:50:34,Will Avengers: Doomsday be the top grossing movie of 2026?,No,0.986,0.987,83103.02637647801,25514.54501,0.30702305466485147,0.01
+2026-12-17 16:55:34,Will Avengers: Doomsday be the top grossing movie of 2026?,Yes,0.012,0.014,38.58456,41.812719984,1.0836645534897895,0.01
+2026-12-17 16:55:34,Will Avengers: Doomsday be the top grossing movie of 2026?,No,0.986,0.988,84974.41651647801,32295.4705,0.3800611033761832,0.01
+2026-12-17 17:00:35,Will Avengers: Doomsday be the top grossing movie of 2026?,Yes,0.012,0.014,38.464317084,35.40029998400001,0.9203413102770377,0.01
+2026-12-17 17:00:35,Will Avengers: Doomsday be the top grossing movie of 2026?,No,0.986,0.988,83988.928936478,32285.570499915997,0.38440269341134264,0.01
